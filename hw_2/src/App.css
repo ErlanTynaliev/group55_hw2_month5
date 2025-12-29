@@ -1,0 +1,36 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  font-style: italic;
+}
+
+.overAge {
+  margin-top: 20px;
+}
+
+.btnsParrent {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.plusBtn:hover {
+  transform: translateY(-1px); /* лёгкое поднятие */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  opacity: 0.9;
+  background: lightgreen;
+  color: black;
+  transition: 0.3s ease;
+}
+
+.minusBtn:hover {
+  background: crimson;
+  color: black;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  opacity: 0.9;
+  transition: 0.3s ease;
+}
